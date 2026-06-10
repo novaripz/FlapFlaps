@@ -1,0 +1,14 @@
+{
+  "images" : [
+    {
+      "filename" : "simulator_screenshot_5BF00A90-C975-4DC2-B68C-7B766CAD7B6E.png",
+      "idiom" : "universal",
+      "platform" : "ios",
+      "size" : "1024x1024"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}
